@@ -1,6 +1,16 @@
+<p align="center">
+  <a href="https://digitalis.io">
+    <img src="https://cdn.prod.website-files.com/68370d67a3c849c28c22f703/68370d67a3c849c28c22f803_digitalis-logo.svg" alt="Digitalis.IO" width="300">
+  </a>
+</p>
+
+<p align="center">
+  <em>Built and maintained by <a href="https://digitalis.io">Digitalis.IO</a></em>
+</p>
+
 # terraform-google-k3s
 
-A Terraform module to deploy production-ready [k3s](https://k3s.io/) Kubernetes clusters on [Google Cloud](https://cloud.google.com/), built by [Digitalis.io](https://digitalis.io).
+A Terraform module to deploy production-ready [k3s](https://k3s.io/) Kubernetes clusters on [Google Cloud](https://cloud.google.com/).
 
 ## Features
 

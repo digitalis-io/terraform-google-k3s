@@ -1,6 +1,14 @@
 # Basic example
 
-Deploys a minimal 3-node cluster (1 server + 2 agents) using default `e2-medium` instances.
+Deploys a minimal 3-node cluster (1 server + 2 agents) using default `e2-medium` instances:
+
+```hcl
+module "k3s" {
+  source         = "../../"
+  project_id     = var.project_id
+  ssh_public_key = var.ssh_public_key
+}
+```
 
 ```bash
 terraform init

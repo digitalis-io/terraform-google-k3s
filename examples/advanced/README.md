@@ -1,6 +1,6 @@
 # Advanced example
 
-Deploys a production-style HA cluster: 3 control-plane nodes, 5 workers, restricted CIDRs, and a custom subnet.
+Deploys a production-style HA cluster: 3 control-plane nodes, 5 workers, restricted CIDRs, a custom subnet, and Helm-only tooling. See `main.tf` for the full `module "k3s"` block.
 
 ```bash
 terraform init
