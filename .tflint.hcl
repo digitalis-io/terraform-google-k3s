@@ -22,11 +22,11 @@ plugin "terraform" {
 #   source  = "github.com/terraform-linters/tflint-ruleset-azurerm"
 # }
 
-# plugin "google" {
-#   enabled = true
-#   version = "0.29.0"
-#   source  = "github.com/terraform-linters/tflint-ruleset-google"
-# }
+plugin "google" {
+  enabled = true
+  version = "0.29.0"
+  source  = "github.com/terraform-linters/tflint-ruleset-google"
+}
 
 rule "terraform_naming_convention" {
   enabled = true
